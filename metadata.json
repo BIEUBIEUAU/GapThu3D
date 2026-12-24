@@ -1,0 +1,6 @@
+{
+  "name": "Gắp Thú 3D",
+  "description": "Game mobile gắp thú bông 3D chân thực với vật lý càng gắp, nhiều máy chủ đề, bộ sưu tập độ hiếm và nhiệm vụ ngày chạy hoàn toàn ngoại tuyến.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
