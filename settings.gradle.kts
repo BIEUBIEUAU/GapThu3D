@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "CanhHoc"
+rootProject.name = "GapThu3D"
 
 include(":app")
